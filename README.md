@@ -1,6 +1,6 @@
 # 葵
 
-[Tiv122530](https://github.com/Tiv122530)。VALORANT の戦績トラッカー [ValorantTracker / Valhub](https://valoranttracker.com) や、ゲームアカウント販売ショップ [NekoShop](https://nekoshop2.com) など、Web・API・iOS アプリを自分で作って運用しています。最近は **Rust** と **セキュリティリサーチ** に力を入れています。
+[Tiv122530](https://github.com/Tiv122530)。VALORANT の戦績トラッカー [ValorantTracker / Valhub](https://valoranttracker.com) など、Web・API・iOS アプリを自分で作って運用しています。ポートフォリオは [aoisatou.com](https://aoisatou.com/) にあります。最近は **Rust** と **セキュリティリサーチ** に力を入れています。
 
 ## いま取り組んでいること
 
@@ -26,10 +26,10 @@
 
 ## プロジェクト
 
+- [aoisatou.com](https://aoisatou.com/) — ポートフォリオ
 - [valoranttracker.com](https://valoranttracker.com) — VALORANT の戦績トラッカー（Web）と iOS アプリ Valhub
 - [ValorantHub-API](https://github.com/Tiv122530/ValorantHub-API) — valoranthub 公開 API の TypeScript SDK。Riot アカウントの連携、ランクと試合の検索、リーダーボード、連携アカウントのショップと所持品、ヒートマップなどの試合解析。
 - [VALORANT-Smurf-Detection-AI](https://github.com/Tiv122530/VALORANT-Smurf-Detection-AI) — 戦績からスマーフアカウントを判定する Python の検出器。
-- [NekoShop](https://nekoshop2.com) — ゲームアカウント販売ショップ。Discord ボット、決済、管理画面まで自前で運用。
 
 ## インフラ
 
