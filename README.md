@@ -21,8 +21,8 @@
 
 ## 仕事
 
-- [CaptchaSonic](https://captchasonic.com/en) — 仕事として関わっています
-- [Trackman](https://www.trackman.com/ja) — 仕事として関わっています
+- [CaptchaSonic](https://captchasonic.com/en) — 2025年4月〜現在
+- [Trackman](https://www.trackman.com/ja) — 2026年5月〜現在
 
 ## プロジェクト
 
